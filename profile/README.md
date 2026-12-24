@@ -9,9 +9,10 @@
 
 | | |
 | :--- | :--- |
-| macOS, Linux | `brew install mcpportal/tap/mcpportal` |
-| Windows | `winget install --id MCPPortal.CLI` |
-| Any system with Node.js | `npm install -g @mcpportal/cli` |
+| **Homebrew** · macOS, Linux | `brew install mcpportal/tap/mcpportal` |
+| **winget** · Windows | `winget install --id MCPPortal.CLI` |
+| **curl** · macOS, Linux | `curl -fsSL https://mcpportal.link/install.sh \| sh` |
+| **npm** · any system with Node.js | `npm install -g @mcpportal/cli` |
 
 ### Connect an agent
 
@@ -37,4 +38,4 @@ Your other servers stay as they are. The sign-in is kept in the system keychain,
 
 You decide what each agent may do: allow a call, ask you first or deny it. The activity history shows who called which tool and when, without the contents of the call. You can disconnect one agent and leave the others working.
 
-The names of other products belong to their owners. MCP Portal is not affiliated with them.
+MCP Portal is commercial software, and its source code is not public. The names of other products belong to their owners. MCP Portal is not affiliated with them.
