@@ -3,25 +3,38 @@
   <img src="https://raw.githubusercontent.com/mcpportal/.github/main/media/banner-light.png" width="100%" alt="Switch agents. Not context.">
 </picture>
 
-**MCP Portal is a shared workspace for your AI agents.** We are building it so that you set up tools, memory, skills and projects once, then use them from Claude Code, Codex, Cursor and other MCP clients.
+**Your tools, memory, skills and projects, connected across the AI agents you use.** Set them up once in MCP Portal, then switch between Claude Code, Codex, Cursor and other MCP clients without starting over.
 
-> [!NOTE]
-> MCP Portal is in development, and the hosted server is not open yet. The command line client is public. Today it signs an agent in, adds the connection and checks it with a test tool.
+### Install
+
+| | |
+| :--- | :--- |
+| macOS, Linux | `brew install mcpportal/tap/mcpportal` |
+| Windows | `winget install --id MCPPortal.CLI` |
+| Any system with Node.js | `npm install -g @mcpportal/cli` |
 
 ### Connect an agent
 
 ```sh
-npx -y @mcpportal/cli connect codex --gateway https://your-portal.example/mcp
+mcpportal connect
 ```
 
-1. Your browser opens. You sign in and choose a workspace.
-2. The terminal shows the exact change to the agent's settings and waits for your answer.
-3. The command saves a copy of the old file and calls a test tool through the new connection.
+1. Choose your agent from the list.
+2. Your browser opens. You sign in and choose a workspace.
+3. The terminal shows the exact change to the agent's settings and waits for your answer.
+4. Portal answers a test call, and the agent is ready to use.
 
-Your other servers stay as they are. The sign-in is kept in the system keychain, never in the agent's settings. To revoke only this connection, run `npx -y @mcpportal/cli logout --profile codex`.
+Your other servers stay as they are. The sign-in is kept in the system keychain, never in the agent's settings. If you already know the agent, name it: `mcpportal connect cursor`.
 
-Run `npx -y @mcpportal/cli connect` to see every supported client.
+### What your agents share
 
-The client runs on macOS, Linux and Windows. [See the package on npm](https://www.npmjs.com/package/@mcpportal/cli).
+| | |
+| :--- | :--- |
+| **Tools** | Add an MCP server by its address or run one from a GitHub repository. |
+| **Memory** | Save a fact once for the agents allowed to see it. Check where it came from, edit it or export it. |
+| **Skills** | Write instructions once, look inside a skill before you install it and choose when agents may use it. |
+| **Projects** | Keep the tools, memory and skills of one project together. |
+
+You decide what each agent may do: allow a call, ask you first or deny it. The activity history shows who called which tool and when, without the contents of the call. You can disconnect one agent and leave the others working.
 
 The names of other products belong to their owners. MCP Portal is not affiliated with them.
